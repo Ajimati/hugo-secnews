@@ -1,0 +1,7 @@
+baseURL = "https://example.org/"
+languageCode = "en"
+title = "Cybersecurity News Digest"
+
+[params]
+  faceseekRef = "YOURCODE"
+  description = "Readers asked for hands-on tools mentioned in our coverage."
